@@ -1,0 +1,63 @@
+
+/* ===== TEAM SECTION PROFESSIONAL FIX ===== */
+.team-section{
+    padding:80px 20px;
+}
+
+.team-section .grid-4{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,320px));
+    justify-content:center;
+    gap:30px;
+}
+
+.team-card{
+    background:#ffffff02;
+    border-radius:18px;
+    overflow:hidden;
+    text-align:center;
+    padding-bottom:20px;
+    max-width:320px;
+    margin:auto;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.team-image{
+    width:100%;
+    height:300px;
+    overflow:hidden;
+}
+
+.team-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.team-card h3{
+    font-size:22px;
+    margin:15px 10px 5px;
+}
+
+.team-card .role{
+    color:#ecc412;
+    font-weight:600;
+}
+
+.team-card .bio{
+    padding:0 15px;
+    color:#f5f7f4;
+}
+
+/* GALLERY FIX */
+.gallery-item img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+}
+
+/* HEADER GLASS EFFECT */
+.site-header{
+    backdrop-filter:blur(13px);
+    background:rgba(255,255,255,.95);
+}
